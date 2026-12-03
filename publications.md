@@ -7,6 +7,10 @@ permalink: /publications/
 ## [GitHub code](https://github.com/haddadi/){:target="_blank"}
 
 
+### 2027:  
+
+*   Mohammadmahdi Maheri, Alberto Centelles Hidalgo, Hamed Haddadi, Alex Davidson, "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs", in [The 36th USENIX Security Symposium](https://www.usenix.org/conference/usenixsecurity27){:target="_blank"}, AUGUST 11–13, 2027, DENVER, CO, USA. [Paper](https://arxiv.org/abs/){:target="_blank"} available.
+
 ### 2026:  
 
 *   Amir Al Sadi, Sina Abdollahi, Adrien Ghosn, Hamed Haddadi, Marios Kogias "Sharing is caring: Attestable and Trusted Cloud Pipelines out of Distrustful Components", in [The 2026 ACM SIGOPS Annual Technical Conference (ATC 2026)](https://sigops.org/s/conferences/atc/2026/){:target="_blank"}, November 15-18, 2026, Shatin, Hong Kong. [Paper](https://arxiv.org/abs/2603.03403){:target="_blank"} and [Code](https://github.com/){:target="_blank"} available.
