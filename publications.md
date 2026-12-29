@@ -9,7 +9,7 @@ permalink: /publications/
 
 ### 2027:  
 
-*   Mohammadmahdi Maheri, Alberto Centelles Hidalgo, Hamed Haddadi, Alex Davidson, "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs", in [The 36th USENIX Security Symposium](https://www.usenix.org/conference/usenixsecurity27){:target="_blank"}, AUGUST 11–13, 2027, DENVER, CO, USA. [Paper](https://arxiv.org/abs/2612.38128){:target="_blank"} available.
+*   Mohammadmahdi Maheri, Alberto Centelles Hidalgo, Hamed Haddadi, Alex Davidson, "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs", in [The 36th USENIX Security Symposium](https://www.usenix.org/conference/usenixsecurity27){:target="_blank"}, August 11–13, 2027, Denver, CO, USA. [Paper](https://arxiv.org/abs/2612.38128){:target="_blank"} available.
 
 *   Mohammadmahdi Maheri, Parnian Fazel, Hamed Haddadi, "When Forgotten Facts Return: Relearning-Aware Unlearning of Knowledge Graph Embeddings via Tangent Kernels", in [The Fifteenth International Conference on Learning Representations (ICLR)](https://iclr.cc/Conferences/2027/index.html){:target="_blank"}, April 26-30, 2027, 2027, CA, USA. [Paper](https://arxiv.org/abs/2610.31075){:target="_blank"} available.
 
